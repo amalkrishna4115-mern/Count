@@ -1,0 +1,117 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+
+.counter-box {
+  width: 330px;
+  margin: 50px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0px 4px 18px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+.val1 {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #6c63ff;
+  margin-bottom: 15px;
+  transition: 0.3s ease-in-out;
+}
+
+
+.val1:hover {
+  transform: scale(1.1);
+}
+
+
+button {
+  padding: 10px 25px;
+  font-size: 17px;
+  margin: 8px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:active {
+  transform: scale(0.92);
+}
+
+
+button:nth-child(2) {
+  background: #ff6b6b;
+  color: white;
+}
+
+button:nth-child(2):hover {
+  background: #e85959;
+}
+
+
+.bt1 {
+  background: #4cd137;
+  color: white;
+}
+
+.bt1:hover {
+  background: #3bb12a;
+}
+
+
+span {
+  display: inline-block;
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #444;
+}
+
+
+span::first-letter {
+  text-transform: capitalize;
+}
+
+
+.btn-clear {
+  background: #ff9f43;
+  color: white;
+  padding: 10px 22px;
+  font-size: 17px;
+  border-radius: 12px;
+  margin-left: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-clear:hover {
+  background: #e68a2e;
+}
+
+.btn-clear:active {
+  transform: scale(0.92);
+}
+body{
+    background-color: #f0eeed;
+}
